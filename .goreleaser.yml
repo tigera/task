@@ -26,7 +26,7 @@ archives:
         format: zip
 
 release:
-  draft: true
+  draft: false
 
 snapshot:
   version_template: "{{.Tag}}"
